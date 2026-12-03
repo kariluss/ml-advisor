@@ -16,11 +16,11 @@ para garantir gratuidade, privacidade dos dados e reprodutibilidade.
 | Módulo | Descrição | Status |
 |--------|-----------|--------|
 | `utils/config` | Descoberta automática do host Ollama (WSL2/Windows) | ✅ Implementado |
-| `agents/ollama_agent` | Cliente HTTP para o Ollama | 🚧 Em desenvolvimento |
-| `core/data_analyzer` | Análise exploratória automatizada | 📋 Planejado |
-| `core/hypothesis_tester` | Testes de hipóteses (scipy) | 📋 Planejado |
-| `core/ml_recommender` | Recomendação de técnicas de ML | 📋 Planejado |
-| `report/report_generator` | Geração de relatórios em Markdown | 📋 Planejado |
+| `agents/ollama_agent` | Cliente HTTP para o Ollama | ✅ Implementado |
+| `core/data_analyzer` | Análise exploratória automatizada | ✅ Implementado |
+| `core/hypothesis_tester` | Testes de hipóteses (scipy) | ✅ Implementado |
+| `core/ml_recommender` | Recomendação de técnicas de ML | ✅ Implementado |
+| `report/report_generator` | Geração de relatórios em Markdown | ✅ Implementado |
 
 Legenda: ✅ concluído · 🚧 em andamento · 📋 planejado
 
@@ -91,3 +91,46 @@ Se o passo 4 imprimir ✅ Tudo funcionando., o ambiente está pronto.
 
 ---
 ## Uso rápido
+### Análise Exploratória da LLM com Notebook
+Abra examples/eda_with_llm.ipynb no VS Code, selecione o kernel "ML Advisor (uv)" e execute as células. O notebook:
+
+1. Gera um dataset sintético.
+2. Produz um resumo estatístico com pandas.
+3. Plota distribuições com seaborn.
+4. Envia o resumo ao LLM local e imprime uma análise interpretativa.
+
+Script de sanidade
+```bash
+uv run python examples/test_ollama.py
+```
+Verifica conexão com o Ollama, lista modelos disponíveis e testa uma
+geração simples.
+
+---
+## Estrutura do repositório
+```text
+ml_advisor/
+├── ml_advisor/              # Código-fonte da biblioteca
+│   ├── core/                # Análise, testes de hipóteses, recomendação
+│   ├── agents/              # Abstrações de agentes LLM (Ollama, etc.)
+│   ├── report/              # Geração de relatórios
+│   └── utils/               # Utilitários (config, carregamento, visualização)
+├── examples/                # Notebooks e scripts de exemplo
+├── tests/                   # Testes automatizados (pytest)
+├── docs/                    # Documentação técnica e metodológica
+│   ├── setup.md             # Roteiro de reprodução do ambiente
+│   ├── architecture.md      # Arquitetura e decisões de projeto
+│   └── decisions.md         # Catálogo de ADRs
+├── pyproject.toml           # Manifesto do projeto e dependências
+├── uv.lock                  # Lockfile de dependências
+├── .flake8                  # Configuração do linter
+├── .gitignore
+└── README.md
+```
+
+---
+## Documentação
+
+- ```docs/setup.md``` — reprodução do ambiente do zero (Windows + WSL2 + Ollama + uv), com troubleshooting.
+- ```docs/architecture.md``` — visão de arquitetura, diagrama de módulos e fluxo de dados.
+- ```docs/decisions.md``` — catálogo de decisões técnicas (ADRs) com justificativa e base teórica.
