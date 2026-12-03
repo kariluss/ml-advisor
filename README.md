@@ -34,8 +34,6 @@ Legenda: ✅ concluído · 🚧 em andamento · 📋 planejado
 - [Uso rápido](#uso-rápido)
 - [Estrutura do repositório](#estrutura-do-repositório)
 - [Documentação](#documentação)
-- [Testes e qualidade de código](#testes-e-qualidade-de-código)
-- [Licença](#licença)
 
 ---
 
