@@ -5,9 +5,9 @@ hipóteses estatísticas e geração de relatórios com recomendações de técn
 de Machine Learning — usando **LLMs locais** via [Ollama](https://ollama.com/)
 para garantir gratuidade, privacidade dos dados e reprodutibilidade.
 
-> Trabalho de Conclusão de Curso — [Curso] — [Instituição]  
-> Autor: Pedro Muniz  
-> Orientador: [Nome do orientador]
+> Trabalho de Conclusão de Curso — Ciência da Computação — Universidade Estadual do Ceará  
+> Autor: Pedro Muniz de Castro e Silva
+> Orientador: Gustavo Augusto Lima Campos
 
 ---
 
